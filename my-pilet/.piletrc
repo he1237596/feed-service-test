@@ -1,0 +1,6 @@
+{
+  "feed": {
+    "url": "http://localhost:3000/api/packages/upload",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjNTVhNDVkNS01YWRkLTQ2MGItOTJiMi0yZjQ2YmM4NDk1NjciLCJlbWFpbCI6ImFkbWluQHBpcmFsLWZlZWQtc2VydmljZS5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NjQyMjIyMzEsImV4cCI6MTc2NDMwODYzMX0.Lv00KJKSxZ42g2CHRpNeTt7C3GYyGW0nX0AUz3uOEAM"
+  }
+}
